@@ -1,0 +1,25 @@
+main:
+
+  - title: "AgentSnare: Learning to Delay, Divert, and Defuse Autonomous Penetration Agents"
+    authors: <strong>Ruoyu Wang*</strong>, Heng Zhao*, Renjie Wu, Mengnan Zhao, Zhixuan Chu, Wanyu Lin, Tianhang Zheng
+    conference_short: arXiv
+    conference: arXiv preprint, 2026. (*Equal contribution)
+    pdf: https://arxiv.org/abs/2607.26998
+    image: ./assets/img/agentsnare.png
+    notes: Under Review
+
+  - title: "CARA: Concept-Aware Risk Attention for Interpretable Collision Anticipation"
+    authors: Zhishan Tao, <strong>Ruoyu Wang</strong>, Yucheng Wu, Enjun Du, Yilei Yuan, Sherwin Ho, Yue Su, Jinbo Su, Yi Hong
+    conference_short: ACM MM
+    conference: ACM International Conference on Multimedia <strong>(ACM MM)</strong>, 2026.
+    pdf: https://arxiv.org/abs/2607.22494
+    image: ./assets/img/cara.png
+    notes: Oral Presentation
+
+  - title: "From Topology to Behavioral Semantics: Enhancing BGP Security by Understanding BGP's Language with LLMs"
+    authors: Heng Zhao, <strong>Ruoyu Wang</strong>, Tianhang Zheng, Qi Li, Bo Lv, Yuyi Wang, Wenliang Du
+    conference_short: arXiv
+    conference: Under review, 2025.
+    pdf: https://arxiv.org/abs/2511.14467
+    image: ./assets/img/bgp.png
+    notes: Preprint

@@ -1,0 +1,44 @@
+# Basic Information
+title: Ruoyu Wang
+position: Undergraduate Student
+affiliation: The University of Hong Kong
+email: u3645257 (at) connect (dot) hku (dot) hk
+
+# Search Engine Optimization (SEO)
+keywords: Ruoyu Wang, AI Security, LLM Agents, Vulnerability Discovery, Interpretable Machine Learning, HKU
+description: Ruoyu Wang's homepage. Undergraduate at the University of Hong Kong working on AI security, LLM agents, and vulnerability discovery.
+canonical: https://Ryuwang3.github.io/
+
+# Links
+# If you don't need one of them, you may delete the corresponding line.
+google_scholar: https://scholar.google.com/citations?hl=en&user=FskJ81oAAAAJ
+github_link: https://github.com/Ryuwang3
+
+# Images (profile picture and favicon)
+avatar: ./assets/img/avatar.png
+favicon: ./assets/img/favicon.png
+favicon_dark: ./assets/img/favicon-dark.png
+
+# Footnote: "Powered by Jekyll and Minimal Light theme."
+enable_footnote: true
+
+# Auto Dark Mode
+auto_dark_mode: true
+
+# Font: "Serif" or "Sans Serif"
+font: "Serif"
+
+# Use this project as a remote theme for GitHub Pages
+remote_theme: yaoyao-liu/minimal-light
+
+# The following files will be removed from the generated website.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - README_zh_Hans.md
+  - README_zh_Hant.md
+  - README_de.md
+  - LICENSE
+  - minimal-light.gemspec
+  - html_source_file/
