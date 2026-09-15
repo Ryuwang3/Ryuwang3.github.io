@@ -4,26 +4,26 @@ layout: homepage
 
 ## About Me
 
-Hi～ I am **Ruoyu Wang**, an undergraduate at the **University of Hong Kong**, pursuing a double major in **Statistics** and **Computer Science**.
+Hi, I’m **Ruoyu Wang**, an undergraduate at the **University of Hong Kong** studying **Statistics** and **Computer Science**.
 
-I am broadly interested in security, systems and large language models, with a particular focus on real-world attack and defense, autonomous penetration agents, vulnerability discovery in system software, network and routing security, AI for security, and security for AI.
+My research focuses on security and systems, especially LLM-driven program analysis, autonomous-agent security, and network and routing security.
 
-**I am always open to collaborations and opportunities — feel free to reach out!**
+I am open to research collaborations and opportunities. Feel free to reach out!
 
 ## Research Interests
 
-- **LLM × Security:** LLM-driven vulnerability discovery, kernel static analysis, agentic attack and defense
-- **Real-World Attack & Defense:** deceiving autonomous penetration agents, network and routing security
-- **LLM Agents:** multi-agent systems, tool use, evaluation in adversarial settings
+- **LLM for Software Security:** vulnerability discovery and static analysis for system software
+- **Autonomous-Agent Security:** attack, defense, and evaluation in adversarial environments
+- **Network and Routing Security:** LLM-based analysis of BGP and real-world routing
 
 ## Education
 
-- **2024.09 - 2028.06 (expected)**, B.Sc. in Statistics and Computer Science, The University of Hong Kong
+- **2024.09 – 2028.06 (expected)**, B.Sc. in Statistics and Computer Science, The University of Hong Kong
 
 ## Experience
 
-- **2026.05 - 2026.08**, LLM Intern at ByteDance (Douyin)
-- **2026.01 - Present**, Research Intern at Tsinghua University
-- **2025.05 - Present**, Research Intern at Zhejiang University
+- **2026.01 – Present**, Research Intern, AI Agent Group, Tsinghua University
+- **2026.05 – 2026.08**, LLM Intern, ByteDance (Douyin)
+- **2025.05 – 2026.01**, Research Intern, AI Safety Lab, Zhejiang University
 
 {% include_relative _includes/publications.md %}
